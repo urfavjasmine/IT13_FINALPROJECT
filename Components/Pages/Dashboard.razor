@@ -1,0 +1,178 @@
+@page "/"
+@page "/dashboard"
+
+<div class="mb-4">
+    <h2 style="font-weight: 600; font-size: 1.5rem; margin-bottom: 4px;">Dashboard</h2>
+    <p class="text-muted" style="margin: 0;">Welcome back, Dr. Admin &mdash; here's your clinic overview</p>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-md-2">
+        <div class="card h-100">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="icon-wrapper" style="background-color: #e0f2fe; color: #0284c7; padding: 12px; border-radius: 12px;">
+                    <span class="material-symbols-outlined">group</span>
+                </div>
+                <div class="badge-trend text-success d-flex align-items-center gap-1" style="font-size: 0.85rem; font-weight: 500;">
+                    <span class="material-symbols-outlined" style="font-size: 16px;">trending_up</span>+12%
+                </div>
+            </div>
+            <h3 style="font-weight: 700; font-size: 1.75rem; margin-bottom: 4px;">142</h3>
+            <div class="text-muted" style="font-size: 0.85rem;">Total Patients Today</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="card h-100">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="icon-wrapper" style="background-color: var(--success-bg); color: var(--success-color); padding: 12px; border-radius: 12px;">
+                    <span class="material-symbols-outlined">calendar_today</span>
+                </div>
+                <div class="badge-trend text-success d-flex align-items-center gap-1" style="font-size: 0.85rem; font-weight: 500;">
+                    <span class="material-symbols-outlined" style="font-size: 16px;">trending_up</span>+5%
+                </div>
+            </div>
+            <h3 style="font-weight: 700; font-size: 1.75rem; margin-bottom: 4px;">38</h3>
+            <div class="text-muted" style="font-size: 0.85rem;">Today's Appointments</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="card h-100">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="icon-wrapper" style="background-color: #fef3c7; color: #d97706; padding: 12px; border-radius: 12px;">
+                    <span class="material-symbols-outlined">shield</span>
+                </div>
+                <div class="badge-trend text-danger d-flex align-items-center gap-1" style="font-size: 0.85rem; font-weight: 500;">
+                    <span class="material-symbols-outlined" style="font-size: 16px;">trending_down</span>-3%
+                </div>
+            </div>
+            <h3 style="font-weight: 700; font-size: 1.75rem; margin-bottom: 4px;">17</h3>
+            <div class="text-muted" style="font-size: 0.85rem;">Pending Claims</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="card h-100 border-danger border-opacity-25" style="background-color: #fffbfa;">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="icon-wrapper" style="background-color: var(--danger-bg); color: var(--danger-color); padding: 12px; border-radius: 12px;">
+                    <span class="material-symbols-outlined">warning</span>
+                </div>
+                <div class="badge-trend text-success d-flex align-items-center gap-1" style="font-size: 0.85rem; font-weight: 500;">
+                    <span class="material-symbols-outlined" style="font-size: 16px;">trending_up</span>+2
+                </div>
+            </div>
+            <h3 style="font-weight: 700; font-size: 1.75rem; margin-bottom: 4px;">8</h3>
+            <div class="text-muted" style="font-size: 0.85rem;">Low Stock Alerts</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="card h-100">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="icon-wrapper" style="background-color: #f3e8ff; color: #7e22ce; padding: 12px; border-radius: 12px;">
+                    <span class="material-symbols-outlined">attach_money</span>
+                </div>
+                <div class="badge-trend text-success d-flex align-items-center gap-1" style="font-size: 0.85rem; font-weight: 500;">
+                    <span class="material-symbols-outlined" style="font-size: 16px;">trending_up</span>+18%
+                </div>
+            </div>
+            <h3 style="font-weight: 700; font-size: 1.75rem; margin-bottom: 4px;">$12,450</h3>
+            <div class="text-muted" style="font-size: 0.85rem;">Daily Revenue</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="card h-100">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="icon-wrapper" style="background-color: #ccfbf1; color: #0f766e; padding: 12px; border-radius: 12px;">
+                    <span class="material-symbols-outlined">monitor_heart</span>
+                </div>
+                <div class="badge-trend text-muted d-flex align-items-center gap-1" style="font-size: 0.85rem; font-weight: 500;">
+                    <span class="material-symbols-outlined" style="font-size: 16px;">trending_flat</span>0%
+                </div>
+            </div>
+            <h3 style="font-weight: 700; font-size: 1.75rem; margin-bottom: 4px;">6</h3>
+            <div class="text-muted" style="font-size: 0.85rem;">Active Consultations</div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-md-7">
+        <div class="card h-100 py-4">
+            <div class="d-flex justify-content-between align-items-center mb-4 px-2">
+                <h5 style="margin: 0; font-weight: 600;">Weekly Revenue</h5>
+                <select class="form-select form-select-sm" style="width: auto; border-radius: 20px;">
+                    <option>This Week</option>
+                    <option>Last Week</option>
+                </select>
+            </div>
+            <div class="chart-container" style="height: 250px; position: relative; padding: 0 16px 20px 40px; border-left: 1px dashed #e2e8f0; border-bottom: 1px dashed #e2e8f0;">
+                <div style="position: absolute; left: 0; bottom: 0; display: flex; flex-direction: column; justify-content: space-between; height: 100%; font-size: 10px; color: #94a3b8; transform: translateX(-100%); padding-right: 8px;">
+                    <span>8000</span>
+                    <span>6000</span>
+                    <span>4000</span>
+                    <span>2000</span>
+                    <span>0</span>
+                </div>
+                <!-- Mock Bar Chart -->
+                <div class="d-flex align-items-end justify-content-around h-100 gap-3" style="width: 100%;">
+                    <div class="bar-col" style="height: 50%; width: 100%; background-color: var(--primary-color); border-radius: 4px 4px 0 0;"></div>
+                    <div class="bar-col" style="height: 65%; width: 100%; background-color: var(--primary-color); border-radius: 4px 4px 0 0;"></div>
+                    <div class="bar-col" style="height: 45%; width: 100%; background-color: var(--primary-color); border-radius: 4px 4px 0 0;"></div>
+                    <div class="bar-col" style="height: 80%; width: 100%; background-color: var(--primary-color); border-radius: 4px 4px 0 0;"></div>
+                    <div class="bar-col" style="height: 75%; width: 100%; background-color: var(--primary-color); border-radius: 4px 4px 0 0;"></div>
+                    <div class="bar-col" style="height: 40%; width: 100%; background-color: var(--primary-color); border-radius: 4px 4px 0 0;"></div>
+                    <div class="bar-col" style="height: 15%; width: 100%; background-color: var(--primary-color); border-radius: 4px 4px 0 0;"></div>
+                </div>
+                <div style="position: absolute; left: 40px; right: 16px; bottom: -24px; display: flex; justify-content: space-around; font-size: 0.75rem; color: #94a3b8;">
+                    <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-5">
+        <div class="card h-100 py-4">
+            <h5 style="margin-top: 0; margin-bottom: 32px; font-weight: 600;">Patient by Department</h5>
+            <div class="d-flex flex-column align-items-center justify-content-center h-100">
+                <!-- Mock Donut Chart as SVG -->
+                <div style="position: relative; width: 220px; height: 220px;">
+                    <svg viewBox="0 0 100 100" style="transform: rotate(-90deg);">
+                        <!-- General -->
+                        <circle cx="50" cy="50" r="35" fill="none" stroke="#1877f2" stroke-width="15" stroke-dasharray="80 140" stroke-dashoffset="0" />
+                        <!-- Pediatrics -->
+                        <circle cx="50" cy="50" r="35" fill="none" stroke="#22c55e" stroke-width="15" stroke-dasharray="50 170" stroke-dashoffset="-85" />
+                        <!-- Cardiology -->
+                        <circle cx="50" cy="50" r="35" fill="none" stroke="#f59e0b" stroke-width="15" stroke-dasharray="40 180" stroke-dashoffset="-140" />
+                        <!-- Orthopedics -->
+                        <circle cx="50" cy="50" r="35" fill="none" stroke="#8b5cf6" stroke-width="15" stroke-dasharray="30 190" stroke-dashoffset="-185" />
+                        <!-- Dermatology -->
+                        <circle cx="50" cy="50" r="35" fill="none" stroke="#14b8a6" stroke-width="15" stroke-dasharray="30 190" stroke-dashoffset="-220" />
+                    </svg>
+                    <!-- Small gap separators -->
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+                        <svg viewBox="0 0 100 100">
+                             <line x1="50" y1="50" x2="50" y2="0" stroke="white" stroke-width="2" transform="rotate(27, 50, 50)"/>
+                             <line x1="50" y1="50" x2="50" y2="0" stroke="white" stroke-width="2" transform="rotate(74, 50, 50)"/>
+                             <line x1="50" y1="50" x2="50" y2="0" stroke="white" stroke-width="2" transform="rotate(113, 50, 50)"/>
+                             <line x1="50" y1="50" x2="50" y2="0" stroke="white" stroke-width="2" transform="rotate(152, 50, 50)"/>
+                             <line x1="50" y1="50" x2="50" y2="0" stroke="white" stroke-width="2" transform="rotate(0, 50, 50)"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Legend -->
+                <div class="d-flex flex-wrap justify-content-center gap-3 mt-4" style="font-size: 0.8rem; color: #64748b;">
+                    <div class="d-flex align-items-center gap-1"><span style="width: 8px; height: 8px; border-radius: 50%; background-color: #1877f2;"></span> General</div>
+                    <div class="d-flex align-items-center gap-1"><span style="width: 8px; height: 8px; border-radius: 50%; background-color: #22c55e;"></span> Pediatrics</div>
+                    <div class="d-flex align-items-center gap-1"><span style="width: 8px; height: 8px; border-radius: 50%; background-color: #f59e0b;"></span> Cardiology</div>
+                    <div class="d-flex align-items-center gap-1"><span style="width: 8px; height: 8px; border-radius: 50%; background-color: #8b5cf6;"></span> Orthopedics</div>
+                    <div class="d-flex align-items-center gap-1"><span style="width: 8px; height: 8px; border-radius: 50%; background-color: #14b8a6;"></span> Dermatology</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card p-4">
+    <div class="d-flex justify-content-between align-items-center mb-0">
+        <h5 style="margin: 0; font-weight: 600;">Recent Patient Activity</h5>
+        <a href="patients/patientlist" class="d-flex align-items-center gap-1" style="font-size: 0.9rem; font-weight: 500;">View All <span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span></a>
+    </div>
+</div>

@@ -1,0 +1,8 @@
+﻿C:\Program Files\dotnet\sdk\10.0.200\Microsoft.Common.CurrentVersion.targets(5395,5): error MSB3027: Could not copy "D:\IT13_project\IT13_FinalProject\obj\Debug\net10.0-windows10.0.19041.0\win-x64\apphost.exe" to "bin\Debug\net10.0-windows10.0.19041.0\win-x64\IT13_FinalProject.exe". Exceeded retry count of 10. Failed. The file is locked by: "IT13_FinalProject (12348)" [D:\IT13_project\IT13_FinalProject\IT13_FinalProject.csproj::TargetFramework=net10.0-windows10.0.19041.0]
+C:\Program Files\dotnet\sdk\10.0.200\Microsoft.Common.CurrentVersion.targets(5395,5): error MSB3021: Unable to copy file "D:\IT13_project\IT13_FinalProject\obj\Debug\net10.0-windows10.0.19041.0\win-x64\apphost.exe" to "bin\Debug\net10.0-windows10.0.19041.0\win-x64\IT13_FinalProject.exe". The process cannot access the file 'D:\IT13_project\IT13_FinalProject\bin\Debug\net10.0-windows10.0.19041.0\win-x64\IT13_FinalProject.exe' because it is being used by another process. [D:\IT13_project\IT13_FinalProject\IT13_FinalProject.csproj::TargetFramework=net10.0-windows10.0.19041.0]
+
+Build FAILED.
+    10 Warning(s)
+    2 Error(s)
+
+Time Elapsed 00:00:13.79

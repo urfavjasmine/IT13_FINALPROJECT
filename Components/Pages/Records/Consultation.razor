@@ -1,0 +1,145 @@
+@page "/records/consultation"
+
+<div class="mb-4 d-flex justify-content-between align-items-center">
+    <div>
+        <h2 style="font-weight: 600; font-size: 1.5rem; margin-bottom: 4px;">Health Records & Consultation</h2>
+        <p class="text-muted" style="margin: 0;">Record patient vitals, diagnosis, and prescriptions</p>
+    </div>
+    <div class="d-flex gap-2">
+        <button class="btn btn-light d-flex align-items-center gap-2 text-primary">
+            <span class="material-symbols-outlined" style="font-size: 18px;">history</span> View History
+        </button>
+        <button class="btn btn-primary d-flex align-items-center gap-2">
+            <span class="material-symbols-outlined" style="font-size: 18px;">save</span> Save Record
+        </button>
+    </div>
+</div>
+
+<div class="row g-4">
+    <!-- Left Column: Patient Context & Vitals -->
+    <div class="col-md-4">
+        <div class="card p-4 mb-4">
+            <div class="d-flex align-items-center gap-3 mb-4">
+                <div class="user-avatar" style="width: 48px; height: 48px; font-size: 1.2rem;">SJ</div>
+                <div>
+                    <h5 style="margin: 0; font-weight: 600;">Sarah Johnson</h5>
+                    <div class="text-muted" style="font-size: 0.85rem;">Female, 34 yrs | ID: P-1042</div>
+                </div>
+            </div>
+            
+            <h6 style="font-weight: 600; color: #475569; margin-bottom: 12px; font-size: 0.85rem; text-transform: uppercase;">Current Vitals</h6>
+            <div class="row g-3">
+                <div class="col-12">
+                    <label class="form-label" style="font-size: 0.8rem;">Blood Pressure (mmHg)</label>
+                    <input type="text" class="form-control form-control-sm" placeholder="120/80" />
+                </div>
+                <div class="col-6">
+                    <label class="form-label" style="font-size: 0.8rem;">Heart Rate (bpm)</label>
+                    <input type="number" class="form-control form-control-sm" placeholder="72" />
+                </div>
+                <div class="col-6">
+                    <label class="form-label" style="font-size: 0.8rem;">Temp (°C)</label>
+                    <input type="text" class="form-control form-control-sm" placeholder="36.8" />
+                </div>
+                <div class="col-6">
+                    <label class="form-label" style="font-size: 0.8rem;">Weight (kg)</label>
+                    <input type="text" class="form-control form-control-sm" placeholder="65.5" />
+                </div>
+                <div class="col-6">
+                    <label class="form-label" style="font-size: 0.8rem;">SpO2 (%)</label>
+                    <input type="number" class="form-control form-control-sm" placeholder="98" />
+                </div>
+            </div>
+        </div>
+        
+        <div class="card p-4">
+            <h6 style="font-weight: 600; color: #475569; margin-bottom: 12px; font-size: 0.85rem; text-transform: uppercase;">Allergies & Alerts</h6>
+            <div class="alert alert-danger" style="background-color: #fee2e2; color: #991b1b; border: none; font-size: 0.85rem; padding: 8px 12px; display: flex; align-items: flex-start; gap: 8px;">
+                <span class="material-symbols-outlined" style="font-size: 18px;">warning</span>
+                <div>Allergic to Penicillin. Mild reaction to peanuts.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Right Column: Consultation Notes -->
+    <div class="col-md-8">
+        <div class="card p-4 mb-4">
+            <h5 style="font-weight: 600; margin-bottom: 16px;">Clinical Notes</h5>
+            
+            <div class="mb-4">
+                <label class="form-label text-muted">Chief Complaint</label>
+                <textarea class="form-control" rows="2" placeholder="Patient describes symptoms of..."></textarea>
+            </div>
+            
+            <div class="mb-4">
+                <label class="form-label text-muted">History of Present Illness (HPI)</label>
+                <textarea class="form-control" rows="3" placeholder="Symptoms started 3 days ago..."></textarea>
+            </div>
+            
+            <div class="mb-4">
+                <label class="form-label text-muted">Diagnosis (ICD-10 Search)</label>
+                <div style="position: relative;">
+                    <span class="material-symbols-outlined" style="position: absolute; left: 12px; top: 10px; color: #94a3b8; font-size: 20px;">search</span>
+                    <input type="text" class="form-control" placeholder="Search diagnosis code or name..." style="padding-left: 40px;" />
+                </div>
+                <div class="mt-2 d-flex flex-wrap gap-2">
+                    <span class="badge bg-light text-dark border p-2 d-flex align-items-center gap-1">
+                        J01.90 - Acute sinusitis, unspecified
+                        <span class="material-symbols-outlined" style="font-size: 14px; cursor: pointer;">close</span>
+                    </span>
+                </div>
+            </div>
+            
+            <div>
+                <label class="form-label text-muted">Treatment Plan / Notes</label>
+                <textarea class="form-control" rows="3" placeholder="Advised rest and hydration..."></textarea>
+            </div>
+        </div>
+
+        <div class="card p-4">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h5 style="font-weight: 600; margin: 0;">Prescriptions (Rx)</h5>
+                <button class="btn btn-light btn-sm d-flex align-items-center gap-1">
+                    <span class="material-symbols-outlined" style="font-size: 16px;">add</span> Add Medicine
+                </button>
+            </div>
+            
+            <div class="table-responsive">
+                <table class="table table-sm">
+                    <thead>
+                        <tr>
+                            <th>Medicine</th>
+                            <th>Dosage</th>
+                            <th>Frequency</th>
+                            <th>Duration</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <select class="form-select form-select-sm">
+                                    <option>Amoxicillin 500mg</option>
+                                    <option>Ibuprofen 400mg</option>
+                                    <option>Paracetamol 500mg</option>
+                                </select>
+                            </td>
+                            <td><input type="text" class="form-control form-control-sm" value="1 Tablet" /></td>
+                            <td>
+                                <select class="form-select form-select-sm">
+                                    <option>BID (Twice a day)</option>
+                                    <option>TID (Three a day)</option>
+                                    <option>QID (Four a day)</option>
+                                </select>
+                            </td>
+                            <td><input type="text" class="form-control form-control-sm" value="7 Days" /></td>
+                            <td class="text-end">
+                                <button class="btn btn-sm text-danger border-0 bg-transparent"><span class="material-symbols-outlined" style="font-size: 18px;">delete</span></button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

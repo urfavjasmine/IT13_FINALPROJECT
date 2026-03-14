@@ -1,0 +1,75 @@
+@page "/insurance/claimslist"
+
+<div class="mb-4 d-flex justify-content-between align-items-center">
+    <div>
+        <h2 style="font-weight: 600; font-size: 1.5rem; margin-bottom: 4px;">Insurance & Claims</h2>
+        <p class="text-muted" style="margin: 0;">Track, manage, and submit insurance claims</p>
+    </div>
+    <button class="btn btn-primary d-flex align-items-center gap-2">
+        <span class="material-symbols-outlined" style="font-size: 18px;">send</span> Submit New Claim
+    </button>
+</div>
+
+<!-- Tabs Mockup -->
+<div class="d-flex border-bottom mb-4">
+    <div class="px-4 py-2" style="border-bottom: 2px solid var(--primary-color); color: var(--primary-color); font-weight: 600; cursor: pointer;">All Claims</div>
+    <div class="px-4 py-2 text-muted" style="cursor: pointer;">Pending <span class="badge bg-secondary ms-1">17</span></div>
+    <div class="px-4 py-2 text-muted" style="cursor: pointer;">Approved</div>
+    <div class="px-4 py-2 text-muted" style="cursor: pointer;">Rejected <span class="badge bg-danger ms-1">2</span></div>
+</div>
+
+<div class="card p-4">
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th>CLAIM ID</th>
+                    <th>DATE SENT</th>
+                    <th>PATIENT</th>
+                    <th>PROVIDER</th>
+                    <th>AMOUNT</th>
+                    <th>STATUS</th>
+                    <th>ACTIONS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="font-weight: 500; color: var(--primary-color);">CLM-2603-01</td>
+                    <td class="text-muted">Mar 14, 2026</td>
+                    <td>Sarah Johnson</td>
+                    <td>BlueCross BlueShield</td>
+                    <td style="font-weight: 600;">$ 850.00</td>
+                    <td><span class="status-badge" style="background-color: #fef3c7; color: #d97706;"><span class="d-flex align-items-center gap-1"><span class="material-symbols-outlined" style="font-size: 14px;">pending</span> Pending</span></span></td>
+                    <td><button class="btn btn-sm btn-light border">View</button></td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 500; color: var(--primary-color);">CLM-2603-02</td>
+                    <td class="text-muted">Mar 12, 2026</td>
+                    <td>Michael Chen</td>
+                    <td>Medicare</td>
+                    <td style="font-weight: 600;">$ 1,200.00</td>
+                    <td><span class="status-badge" style="background-color: var(--success-bg); color: var(--success-color);"><span class="d-flex align-items-center gap-1"><span class="material-symbols-outlined" style="font-size: 14px;">check_circle</span> Approved</span></span></td>
+                    <td><button class="btn btn-sm btn-light border">View</button></td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 500; color: var(--primary-color);">CLM-2603-03</td>
+                    <td class="text-muted">Mar 10, 2026</td>
+                    <td>James Wilson</td>
+                    <td>Aetna</td>
+                    <td style="font-weight: 600;">$ 450.00</td>
+                    <td><span class="status-badge" style="background-color: var(--danger-bg); color: var(--danger-color);"><span class="d-flex align-items-center gap-1"><span class="material-symbols-outlined" style="font-size: 14px;">cancel</span> Rejected</span></span></td>
+                    <td><button class="btn btn-sm btn-primary">Fix & Resend</button></td>
+                </tr>
+                 <tr>
+                    <td style="font-weight: 500; color: var(--primary-color);">CLM-2603-04</td>
+                    <td class="text-muted">Mar 08, 2026</td>
+                    <td>Emily Davis</td>
+                    <td>UnitedHealthcare</td>
+                    <td style="font-weight: 600;">$ 320.00</td>
+                    <td><span class="status-badge" style="background-color: var(--success-bg); color: var(--success-color);"><span class="d-flex align-items-center gap-1"><span class="material-symbols-outlined" style="font-size: 14px;">check_circle</span> Approved</span></span></td>
+                    <td><button class="btn btn-sm btn-light border">View</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

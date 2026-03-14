@@ -1,0 +1,86 @@
+@page "/admin/settings"
+
+<div class="mb-4">
+    <h2 style="font-weight: 600; font-size: 1.5rem; margin-bottom: 4px;">System Settings</h2>
+    <p class="text-muted" style="margin: 0;">Configure global ERP preferences and clinic metadata</p>
+</div>
+
+<div class="row g-4">
+    <!-- Left Navigation Menu -->
+    <div class="col-md-3">
+        <div class="card p-3">
+            <div class="nav flex-column nav-pills gap-1">
+                <a class="nav-link active d-flex align-items-center gap-2" style="background-color: #eff6ff; color: var(--primary-color); font-weight: 500;">
+                    <span class="material-symbols-outlined" style="font-size: 18px;">domain</span> Clinic Profile
+                </a>
+                <a class="nav-link text-muted d-flex align-items-center gap-2" style="cursor: pointer;">
+                    <span class="material-symbols-outlined" style="font-size: 18px;">palette</span> Appearance
+                </a>
+                <a class="nav-link text-muted d-flex align-items-center gap-2" style="cursor: pointer;">
+                    <span class="material-symbols-outlined" style="font-size: 18px;">receipt_long</span> Billing & Tax
+                </a>
+                <a class="nav-link text-muted d-flex align-items-center gap-2" style="cursor: pointer;">
+                    <span class="material-symbols-outlined" style="font-size: 18px;">security</span> Security Policies
+                </a>
+                <a class="nav-link text-muted d-flex align-items-center gap-2" style="cursor: pointer;">
+                    <span class="material-symbols-outlined" style="font-size: 18px;">cloud_sync</span> Backups
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Active Settings View -->
+    <div class="col-md-9">
+        <div class="card p-4">
+            <h5 style="font-weight: 600; margin-bottom: 24px;">Clinic Profile Details</h5>
+            
+            <div class="d-flex align-items-center gap-4 mb-4 pb-4 border-bottom">
+                <div style="width: 80px; height: 80px; background-color: #f8fafc; border: 1px dashed #cbd5e1; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #94a3b8; cursor: pointer;">
+                    <div class="text-center">
+                         <span class="material-symbols-outlined" style="font-size: 28px;">upload_file</span>
+                    </div>
+                </div>
+                <div>
+                    <h6 style="font-weight: 600; margin-bottom: 4px;">Clinic Logo</h6>
+                    <p class="text-muted" style="font-size: 0.85rem; margin-bottom: 12px;">Recommended size: 256x256px. PNG or JPG.</p>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-sm btn-outline">Change Image</button>
+                        <button class="btn btn-sm text-danger bg-transparent border-0 d-flex align-items-center px-0">
+                            <span class="material-symbols-outlined" style="font-size: 16px;">delete</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 mb-4 pb-4 border-bottom">
+                <div class="col-md-6">
+                    <label class="form-label">Clinic Name</label>
+                    <input type="text" class="form-control" value="MedFlow General Hospital" />
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Registration / Tax ID</label>
+                    <input type="text" class="form-control" value="TX-12984-MF" />
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Primary Contact Email</label>
+                    <input type="email" class="form-control" value="hello@medflow.clinic" />
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Primary Phone</label>
+                    <input type="text" class="form-control" value="(555) 987-6543" />
+                </div>
+                <div class="col-12">
+                    <label class="form-label">Registered Address</label>
+                    <textarea class="form-control" rows="2">123 Health Avenue, Medical District, NY 10001</textarea>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-end gap-3">
+                <button class="btn btn-light px-4">Discard Changes</button>
+                <button class="btn btn-primary d-flex align-items-center gap-2 px-4">
+                    <span class="material-symbols-outlined" style="font-size: 18px;">save</span> Save Settings
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

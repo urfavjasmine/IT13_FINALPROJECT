@@ -1,0 +1,75 @@
+@page "/login"
+
+<!-- This overrides the global Layout for just this page -->
+<style>
+    .app-wrapper {
+        background-color: #f4f6f8;
+    }
+    .sidebar-overlay, .topbar {
+        display: none !important;
+    }
+    .page-container {
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+</style>
+
+<div class="d-flex" style="width: 1000px; height: 600px; background-color: white; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); overflow: hidden;">
+    
+    <!-- Left Promotional/Branding Panel -->
+    <div style="flex: 1; background: linear-gradient(135deg, var(--primary-color) 0%, #0d47a1 100%); padding: 48px; color: white; display: flex; flex-direction: column; justify-content: space-between;">
+        <div class="d-flex align-items-center gap-2">
+            <span class="material-symbols-outlined" style="font-size: 40px; color: var(--success-color);">local_hospital</span>
+            <span style="font-size: 1.75rem; font-weight: 700; letter-spacing: -0.5px;">MedFlow</span>
+        </div>
+        
+        <div>
+            <h2 style="font-weight: 700; font-size: 2.25rem; margin-bottom: 16px; line-height: 1.2;">Integrated Clinical & Revenue Cycle Management.</h2>
+            <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 0;">Everything your clinic needs to operate efficiently in one consolidated platform.</p>
+        </div>
+        
+        <div style="font-size: 0.85rem; opacity: 0.6;">
+            &copy; 2026 MedFlow Solutions. All rights reserved.
+        </div>
+    </div>
+
+    <!-- Right Login Form Panel -->
+    <div style="flex: 1; padding: 64px 48px; display: flex; flex-direction: column; justify-content: center;">
+        <h3 style="font-weight: 700; font-size: 1.75rem; margin-bottom: 8px;">Welcome Back</h3>
+        <p class="text-muted mb-4 pb-2">Please enter your credentials to access the system.</p>
+        
+        <form>
+            <div class="mb-4">
+                <label class="form-label" style="font-weight: 600; color: #475569;">Employee ID / Email</label>
+                <div style="position: relative;">
+                    <span class="material-symbols-outlined" style="position: absolute; left: 14px; top: 12px; color: #94a3b8; font-size: 20px;">mail</span>
+                    <input type="email" class="form-control py-2" placeholder="admin@medflow.clinic" style="padding-left: 44px; font-size: 1rem;" />
+                </div>
+            </div>
+            
+            <div class="mb-4">
+                <div class="d-flex justify-content-between align-items-center">
+                    <label class="form-label mb-0" style="font-weight: 600; color: #475569;">Password</label>
+                    <a href="#" style="font-size: 0.85rem; font-weight: 500;">Forgot password?</a>
+                </div>
+                <div style="position: relative; margin-top: 8px;">
+                    <span class="material-symbols-outlined" style="position: absolute; left: 14px; top: 12px; color: #94a3b8; font-size: 20px;">lock</span>
+                    <input type="password" class="form-control py-2" placeholder="••••••••" style="padding-left: 44px; font-size: 1rem;" />
+                    <span class="material-symbols-outlined" style="position: absolute; right: 14px; top: 12px; color: #94a3b8; font-size: 20px; cursor: pointer;">visibility</span>
+                </div>
+            </div>
+            
+            <div class="mb-5 align-items-center d-flex gap-2">
+                <input type="checkbox" id="rememberMe" style="width: 16px; height: 16px;" />
+                <label for="rememberMe" style="font-size: 0.9rem; color: #475569; cursor: pointer;">Remember my device for 30 days</label>
+            </div>
+            
+            <a href="dashboard" class="btn btn-primary w-100 py-3 d-flex justify-content-center" style="font-size: 1rem; font-weight: 600; border-radius: 8px;">
+                Sign In to MedFlow
+            </a>
+        </form>
+    </div>
+</div>

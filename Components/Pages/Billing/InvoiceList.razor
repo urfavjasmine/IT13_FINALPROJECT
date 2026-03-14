@@ -1,0 +1,143 @@
+@page "/billing/invoicelist"
+
+<div class="mb-4">
+    <h2 style="font-weight: 600; font-size: 1.5rem; margin-bottom: 4px;">Billing & Invoicing</h2>
+    <p class="text-muted" style="margin: 0;">Manage patient invoices and process payments</p>
+</div>
+
+<div class="row g-4">
+    <!-- Left Column: Invoice List -->
+    <div class="col-md-7 border-end pe-4">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div style="position: relative; width: 250px;">
+                <span class="material-symbols-outlined" style="position: absolute; left: 12px; top: 10px; color: var(--text-muted); font-size: 20px;">search</span>
+                <input type="text" class="form-control" placeholder="Search invoices..." style="padding-left: 40px;" />
+            </div>
+            <button class="btn btn-outline d-flex align-items-center gap-2">
+                <span class="material-symbols-outlined" style="font-size: 18px;">filter_list</span> Filter
+            </button>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>INVOICE #</th>
+                        <th>PATIENT</th>
+                        <th>DATE</th>
+                        <th>AMOUNT</th>
+                        <th>STATUS</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background-color: #f8fafc; cursor: pointer;">
+                        <td style="color: var(--primary-color); font-weight: 500;">INV-2026-001</td>
+                        <td>Sarah Johnson</td>
+                        <td class="text-muted">Today, 10:30 AM</td>
+                        <td style="font-weight: 600;">$ 145.00</td>
+                        <td><span class="status-badge" style="background-color: #fef3c7; color: #d97706;">Pending</span></td>
+                    </tr>
+                    <tr style="cursor: pointer;">
+                        <td style="color: var(--primary-color); font-weight: 500;">INV-2026-002</td>
+                        <td>Michael Chen</td>
+                        <td class="text-muted">Yesterday</td>
+                        <td style="font-weight: 600;">$ 320.50</td>
+                        <td><span class="status-badge status-active">Paid</span></td>
+                    </tr>
+                    <tr style="cursor: pointer;">
+                        <td style="color: var(--primary-color); font-weight: 500;">INV-2026-003</td>
+                        <td>Emily Davis</td>
+                        <td class="text-muted">Mar 10, 2026</td>
+                        <td style="font-weight: 600;">$ 85.00</td>
+                        <td><span class="status-badge" style="background-color: #fef3c7; color: #d97706;">Pending</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Right Column: Active Invoice View -->
+    <div class="col-md-5 ps-4">
+        <div class="card p-4 sticky-top" style="top: 24px;">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5 style="font-weight: 600; margin: 0;">Invoice Details</h5>
+                <span class="badge bg-warning text-dark px-3 py-2" style="border-radius: 20px;">PENDING</span>
+            </div>
+            
+            <div class="text-muted mb-4" style="font-size: 0.9rem;">
+                <div>Invoice #: <strong class="text-dark">INV-2026-001</strong></div>
+                <div>Patient: <strong class="text-dark">Sarah Johnson (P-1042)</strong></div>
+                <div>Date: <strong class="text-dark">March 14, 2026</strong></div>
+                <div>Attending: <strong class="text-dark">Dr. Admin</strong></div>
+            </div>
+
+            <div class="table-responsive mb-4">
+                <table class="table table-sm">
+                    <thead>
+                        <tr>
+                            <th class="text-muted">DESCRIPTION</th>
+                            <th class="text-muted text-end">QTY</th>
+                            <th class="text-muted text-end">TOTAL</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>General Consultation</td>
+                            <td class="text-end">1</td>
+                            <td class="text-end">$ 80.00</td>
+                        </tr>
+                        <tr>
+                            <td>CBC Lab Test</td>
+                            <td class="text-end">1</td>
+                            <td class="text-end">$ 45.00</td>
+                        </tr>
+                        <tr>
+                            <td>Amoxicillin 500mg</td>
+                            <td class="text-end">10</td>
+                            <td class="text-end">$ 20.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="border-top pt-3 mb-4">
+                <div class="d-flex justify-content-between mb-2 text-muted">
+                    <span>Subtotal</span>
+                    <span>$ 145.00</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2 text-muted">
+                    <span>Tax (0%)</span>
+                    <span>$ 0.00</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2 text-success">
+                    <span>Discount</span>
+                    <span>- $ 0.00</span>
+                </div>
+                <div class="d-flex justify-content-between mt-3 pt-3 border-top" style="font-size: 1.25rem; font-weight: 700;">
+                    <span>Total Due</span>
+                    <span>$ 145.00</span>
+                </div>
+            </div>
+
+            <h6 style="font-weight: 600; font-size: 0.85rem; color: #64748b; margin-bottom: 12px; text-transform: uppercase;">Payment Method</h6>
+            <div class="d-flex gap-2 mb-4">
+                <button class="btn flex-fill border border-primary text-primary" style="background-color: #eff6ff;">
+                    <span class="material-symbols-outlined mb-1">payments</span>
+                    <div style="font-size: 0.8rem;">Cash</div>
+                </button>
+                <button class="btn flex-fill btn-outline">
+                    <span class="material-symbols-outlined mb-1">credit_card</span>
+                    <div style="font-size: 0.8rem;">Card</div>
+                </button>
+                <button class="btn flex-fill btn-outline">
+                    <span class="material-symbols-outlined mb-1">shield</span>
+                    <div style="font-size: 0.8rem;">Insurance</div>
+                </button>
+            </div>
+
+            <button class="btn btn-primary w-100 d-flex justify-content-center py-3" style="font-size: 1rem; font-weight: 600;">
+                Record Payment
+            </button>
+        </div>
+    </div>
+</div>

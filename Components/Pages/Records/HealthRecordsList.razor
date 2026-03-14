@@ -1,0 +1,101 @@
+@page "/records/healthrecords"
+
+<div class="mb-4 d-flex justify-content-between align-items-end">
+    <div>
+        <h2 style="font-weight: 600; font-size: 1.5rem; margin-bottom: 4px; color: #1e293b;">Health Records / Consultations</h2>
+        <p class="text-muted" style="margin: 0; font-size: 0.9rem;">View and manage patient consultations</p>
+    </div>
+</div>
+
+<div class="card p-4 border-0 shadow-sm" style="border-radius: 8px;">
+    <!-- Tabs and Action Button -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div class="d-flex gap-4" style="font-size: 0.95rem;">
+            <div style="background-color: #1877f2; color: white; padding: 6px 16px; border-radius: 4px; font-weight: 500; cursor: pointer;">All</div>
+            <div class="text-muted" style="padding: 6px 0; cursor: pointer; font-weight: 500;">Today</div>
+            <div class="text-muted" style="padding: 6px 0; cursor: pointer; font-weight: 500;">This Week</div>
+        </div>
+        <button class="btn btn-primary d-flex align-items-center gap-2" style="background-color: #1877f2; border: none; font-weight: 500; border-radius: 4px; padding: 8px 16px;">
+            <span class="material-symbols-outlined" style="font-size: 18px;">add</span> New Consultation
+        </button>
+    </div>
+
+    <!-- Data Table -->
+    <div class="table-responsive">
+        <table class="table align-middle" style="border-collapse: separate; border-spacing: 0;">
+            <thead style="background-color: transparent;">
+                <tr>
+                    <th class="text-muted fw-semibold" style="font-size: 0.75rem; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0; border-top: 1px solid #e2e8f0;">CONSULTATION ID</th>
+                    <th class="text-muted fw-semibold" style="font-size: 0.75rem; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0; border-top: 1px solid #e2e8f0;">PATIENT</th>
+                    <th class="text-muted fw-semibold" style="font-size: 0.75rem; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0; border-top: 1px solid #e2e8f0;">DOCTOR</th>
+                    <th class="text-muted fw-semibold" style="font-size: 0.75rem; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0; border-top: 1px solid #e2e8f0;">DATE</th>
+                    <th class="text-muted fw-semibold" style="font-size: 0.75rem; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0; border-top: 1px solid #e2e8f0;">CHIEF COMPLAINT</th>
+                    <th class="text-muted fw-semibold" style="font-size: 0.75rem; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0; border-top: 1px solid #e2e8f0;">STATUS</th>
+                    <th class="text-muted fw-semibold" style="font-size: 0.75rem; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0; border-top: 1px solid #e2e8f0; text-align: right; padding-right: 16px;">ACTIONS</th>
+                </tr>
+            </thead>
+            <tbody style="font-size: 0.9rem; color: #475569;">
+                <tr>
+                    <td style="padding: 16px 8px; color: #1e293b; font-weight: 500; border-bottom: 1px solid #f1f5f9; color: #1877f2;">C-2041</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9; color: #1e293b; font-weight: 500;">Sarah Johnson<br/><span style="color: #94a3b8; font-weight: 400; font-size: 0.8rem;">P-1042</span></td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">Dr. Smith</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">2026-03-14</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">Chest pain, shortness of breath</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;"><span style="color: #3b82f6; background-color: #eff6ff; padding: 4px 12px; border-radius: 12px; font-size: 0.8rem; font-weight: 600;">In Progress</span></td>
+                    <td style="padding: 16px 16px 16px 8px; border-bottom: 1px solid #f1f5f9; text-align: right;">
+                        <span class="material-symbols-outlined ms-2" style="font-size: 18px; cursor: pointer; color: #94a3b8;">description</span>
+                        <span class="material-symbols-outlined ms-2" style="font-size: 18px; cursor: pointer; color: #94a3b8;">shopping_cart_checkout</span>
+                    </td>
+                </tr>
+                <tr>
+                     <td style="padding: 16px 8px; color: #1e293b; font-weight: 500; border-bottom: 1px solid #f1f5f9; color: #1877f2;">C-2040</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9; color: #1e293b; font-weight: 500;">Michael Chen<br/><span style="color: #94a3b8; font-weight: 400; font-size: 0.8rem;">P-1038</span></td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">Dr. Adams</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">2026-03-14</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">Annual check-up</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;"><span style="color: #f59e0b; background-color: #fffbeb; padding: 4px 12px; border-radius: 12px; font-size: 0.8rem; font-weight: 600;">Waiting</span></td>
+                    <td style="padding: 16px 16px 16px 8px; border-bottom: 1px solid #f1f5f9; text-align: right;">
+                        <span class="material-symbols-outlined ms-2" style="font-size: 18px; cursor: pointer; color: #94a3b8;">description</span>
+                        <span class="material-symbols-outlined ms-2" style="font-size: 18px; cursor: pointer; color: #94a3b8;">shopping_cart_checkout</span>
+                    </td>
+                </tr>
+                 <tr>
+                    <td style="padding: 16px 8px; color: #1e293b; font-weight: 500; border-bottom: 1px solid #f1f5f9; color: #1877f2;">C-2039</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9; color: #1e293b; font-weight: 500;">Emily Davis<br/><span style="color: #94a3b8; font-weight: 400; font-size: 0.8rem;">P-1035</span></td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">Dr. Smith</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">2026-03-13</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">Migraine, nausea</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;"><span style="color: #10b981; background-color: #ecfdf5; padding: 4px 12px; border-radius: 12px; font-size: 0.8rem; font-weight: 600;">Completed</span></td>
+                    <td style="padding: 16px 16px 16px 8px; border-bottom: 1px solid #f1f5f9; text-align: right;">
+                        <span class="material-symbols-outlined ms-2" style="font-size: 18px; cursor: pointer; color: #94a3b8;">description</span>
+                        <span class="material-symbols-outlined ms-2" style="font-size: 18px; cursor: pointer; color: #94a3b8;">shopping_cart_checkout</span>
+                    </td>
+                </tr>
+                 <tr>
+                    <td style="padding: 16px 8px; color: #1e293b; font-weight: 500; border-bottom: 1px solid #f1f5f9; color: #1877f2;">C-2038</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9; color: #1e293b; font-weight: 500;">James Wilson<br/><span style="color: #94a3b8; font-weight: 400; font-size: 0.8rem;">P-1029</span></td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">Dr. Patel</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">2026-03-13</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">Follow-up: Diabetes management</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;"><span style="color: #10b981; background-color: #ecfdf5; padding: 4px 12px; border-radius: 12px; font-size: 0.8rem; font-weight: 600;">Completed</span></td>
+                    <td style="padding: 16px 16px 16px 8px; border-bottom: 1px solid #f1f5f9; text-align: right;">
+                        <span class="material-symbols-outlined ms-2" style="font-size: 18px; cursor: pointer; color: #94a3b8;">description</span>
+                        <span class="material-symbols-outlined ms-2" style="font-size: 18px; cursor: pointer; color: #94a3b8;">shopping_cart_checkout</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="padding: 16px 8px; color: #1e293b; font-weight: 500; border-bottom: 1px solid #f1f5f9; color: #1877f2;">C-2037</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9; color: #1e293b; font-weight: 500;">Maria Garcia<br/><span style="color: #94a3b8; font-weight: 400; font-size: 0.8rem;">P-1025</span></td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">Dr. Adams</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">2026-03-12</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;">Skin rash, itching</td>
+                    <td style="padding: 16px 8px; border-bottom: 1px solid #f1f5f9;"><span style="color: #10b981; background-color: #ecfdf5; padding: 4px 12px; border-radius: 12px; font-size: 0.8rem; font-weight: 600;">Completed</span></td>
+                    <td style="padding: 16px 16px 16px 8px; border-bottom: 1px solid #f1f5f9; text-align: right;">
+                        <span class="material-symbols-outlined ms-2" style="font-size: 18px; cursor: pointer; color: #94a3b8;">description</span>
+                        <span class="material-symbols-outlined ms-2" style="font-size: 18px; cursor: pointer; color: #94a3b8;">shopping_cart_checkout</span>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

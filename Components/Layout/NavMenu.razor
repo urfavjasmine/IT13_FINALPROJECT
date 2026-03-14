@@ -1,0 +1,108 @@
+﻿<div class="sidebar-overlay">
+    <div class="sidebar-brand">
+        <span class="material-symbols-outlined" style="color: var(--success-color); font-size: 32px;">local_hospital</span>
+        <div>
+            <div style="line-height: 1;">MedFlow</div>
+            <div style="font-size: 0.65rem; color: #cbd5e1; font-weight: 400; margin-top: 4px;">Clinical & Revenue ERP</div>
+        </div>
+    </div>
+
+    <div class="sidebar-nav">
+        <NavLink class="nav-item-link" href="" Match="NavLinkMatch.All">
+            <span class="material-symbols-outlined icon">grid_view</span>
+            Dashboard
+        </NavLink>
+
+        <div class="nav-item-group">
+            <div class="nav-item-link" @onclick="TogglePatients">
+                <span class="material-symbols-outlined icon">group</span>
+                Patients
+                <span class="material-symbols-outlined ms-auto" style="font-size: 18px">@(patientsExpanded ? "expand_less" : "expand_more")</span>
+            </div>
+            @if (patientsExpanded)
+            {
+                <NavLink class="nav-sub-item" href="patients/patientlist">Patient List</NavLink>
+                <NavLink class="nav-sub-item" href="patients/patientregistration">Registration</NavLink>
+                <NavLink class="nav-sub-item" href="patients/search">Search</NavLink>
+            }
+        </div>
+
+        <div class="nav-item-group mt-2">
+            <div class="nav-item-link" @onclick="ToggleRecords">
+                <span class="material-symbols-outlined icon">description</span>
+                Health Records
+                <span class="material-symbols-outlined ms-auto" style="font-size: 18px">@(recordsExpanded ? "expand_less" : "expand_more")</span>
+            </div>
+            @if (recordsExpanded)
+            {
+                <NavLink class="nav-sub-item" href="records/healthrecords">Consultations</NavLink>
+                <NavLink class="nav-sub-item" href="records/serviceentry">Service Entry</NavLink>
+            }
+        </div>
+
+        <div class="nav-item-group mt-2">
+            <div class="nav-item-link">
+                <span class="material-symbols-outlined icon">attach_money</span>
+                Billing
+                <span class="material-symbols-outlined ms-auto" style="font-size: 18px">chevron_right</span>
+            </div>
+        </div>
+
+        <div class="nav-item-group mt-2">
+            <div class="nav-item-link">
+                <span class="material-symbols-outlined icon">shield</span>
+                Insurance
+                <span class="material-symbols-outlined ms-auto" style="font-size: 18px">chevron_right</span>
+            </div>
+        </div>
+
+        <div class="nav-item-group mt-2">
+            <div class="nav-item-link">
+                <span class="material-symbols-outlined icon">medication</span>
+                Pharmacy
+                <span class="material-symbols-outlined ms-auto" style="font-size: 18px">chevron_right</span>
+            </div>
+        </div>
+
+        <NavLink class="nav-item-link mt-2" href="reports/reportsdashboard">
+            <span class="material-symbols-outlined icon">bar_chart</span>
+            Reports
+        </NavLink>
+
+        <NavLink class="nav-item-link mt-2" href="admin/usermanagement">
+            <span class="material-symbols-outlined icon">manage_accounts</span>
+            User Management
+        </NavLink>
+
+        <NavLink class="nav-item-link mt-2" href="admin/settings">
+            <span class="material-symbols-outlined icon">settings</span>
+            Settings
+        </NavLink>
+    </div>
+
+    <div class="sidebar-footer">
+        <div class="user-avatar">AD</div>
+        <div class="ms-2 flex-grow-1" style="overflow: hidden;">
+            <div style="font-size: 0.9rem; font-weight: 600; white-space: nowrap; text-overflow: ellipsis;">Dr. Admin</div>
+            <div style="font-size: 0.75rem; color: #94a3b8; white-space: nowrap; text-overflow: ellipsis;">System Administrator</div>
+        </div>
+        <button class="icon-btn" style="color: #94a3b8;">
+            <span class="material-symbols-outlined" style="font-size: 20px;">logout</span>
+        </button>
+    </div>
+</div>
+
+@code {
+    private bool patientsExpanded = true;
+    private bool recordsExpanded = false;
+
+    private void TogglePatients()
+    {
+        patientsExpanded = !patientsExpanded;
+    }
+
+    private void ToggleRecords()
+    {
+        recordsExpanded = !recordsExpanded;
+    }
+}
